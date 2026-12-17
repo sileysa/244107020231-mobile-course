@@ -29,7 +29,7 @@ Metode: review statis kode dan konfigurasi, uji dinamis pada build rilis di pera
 | SEC-003 | Build rilis tanpa obfuscation dan minify eksplisit | M7 | Sedang | Diperbaiki |
 | SEC-004 | Login tiruan tanpa server | M3 | Tinggi (jika produksi) | Diterima (lihat risk register) |
 | SEC-005 | Data SQLite tidak terenkripsi | M9 | Sedang | Dikurangi, sisanya diterima |
-| SEC-006 | Pembatasan API key Firebase | M1/M8 | Rendah | [Sudah dibatasi] |
+| SEC-006 | Pembatasan API key Firebase | M1/M8 | Rendah | Sudah dibatasi |
 | SEC-007 | Pertanyaan chat dikirim ke pihak ketiga | M6 | Rendah | Diterima, didokumentasikan |
 | SEC-008 | 25 paket punya versi lebih baru | M2 | Rendah | Ditinjau, dipertahankan |
 
